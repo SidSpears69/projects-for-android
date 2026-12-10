@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Маршруты — Северный маршрут</title>
+  <link rel="stylesheet" href="../../../main/assets/site/theme.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="trails">
+  <header>
+    <div class="head">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">▲</span>Северный маршрут</a>
+      <span class="demo">Демо</span>
+    </div>
+  </header>
+  <main>
+    <section class="intro"><p class="eyebrow">Южный Урал</p><h1>Маршруты</h1><p>Выберите уровень и откройте описание маршрута.</p></section>
+    <div class="pills" role="group" aria-label="Сложность">
+      <button class="pill" data-filter="all" aria-pressed="true">Все</button>
+      <button class="pill" data-filter="easy" aria-pressed="false">Лёгкие</button>
+      <button class="pill" data-filter="moderate" aria-pressed="false">Средние</button>
+    </div>
+    <div class="stack">
+      <details class="card route" data-category="easy" id="lake" open>
+        <summary>Тропа к озеру</summary>
+        <div class="facts"><span>6 км</span><span>3 часа</span><span>Набор 90 м</span></div>
+        <p>Круг вдоль берега через сосновый лес. На середине пути есть место для привала с видом на озеро.</p>
+      </details>
+      <details class="card route" data-category="easy" id="pines">
+        <summary>Сосновый бор</summary>
+        <div class="facts"><span>8 км</span><span>4 часа</span><span>Набор 120 м</span></div>
+        <p>Пологая тропа от лесной дороги к смотровой площадке.</p>
+      </details>
+      <details class="card route" data-category="moderate" id="ridge">
+        <summary>Гребень на рассвете</summary>
+        <div class="facts"><span>11 км</span><span>6 часов</span><span>Набор 480 м</span></div>
+        <p>Каменный подъём к открытому гребню. Нужны треккинговые ботинки и одежда от ветра.</p>
+      </details>
+      <details class="card route" data-category="moderate" id="rock">
+        <summary>Каменный мыс</summary>
+        <div class="facts"><span>13 км</span><span>7 часов</span><span>Набор 320 м</span></div>
+        <p>Длинный переход вдоль склонов с выходом к скалам над водой.</p>
+      </details>
+    </div>
+  </main>
+  <nav aria-label="Разделы сайта">
+    <a href="index.html">Главная</a>
+    <a href="details.html" aria-current="page">Маршруты</a>
+  </nav>
+</body>
+</html>

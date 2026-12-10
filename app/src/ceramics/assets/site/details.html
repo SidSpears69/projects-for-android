@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Каталог — Тёплая глина</title>
+  <link rel="stylesheet" href="../../../main/assets/site/theme.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="ceramics">
+  <header>
+    <div class="head">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">◒</span>Тёплая глина</a>
+      <span class="demo">Демо</span>
+    </div>
+  </header>
+  <main>
+    <section class="intro"><p class="eyebrow">Керамическая мастерская</p><h1>Каталог</h1><p>Выберите категорию и добавьте изделие в демо-корзину.</p></section>
+    <div class="pills" role="group" aria-label="Категория">
+      <button class="pill" data-filter="all" aria-pressed="true">Все</button>
+      <button class="pill" data-filter="table" aria-pressed="false">Посуда</button>
+      <button class="pill" data-filter="decor" aria-pressed="false">Декор</button>
+    </div>
+    <div class="stack">
+      <article class="card product" id="cup" data-category="table"><img src="mug.jpg" alt=""><div><h3>Чашка «Овёс»</h3><p>1 490 ₽</p></div><button class="cta add" data-product="cup" aria-label="Добавить чашку Овёс">Добавить</button></article>
+      <article class="card product" id="bowl" data-category="table"><img src="bowl.jpg" alt=""><div><h3>Пиала «Туман»</h3><p>1 690 ₽</p></div><button class="cta add" data-product="bowl" aria-label="Добавить пиалу Туман">Добавить</button></article>
+      <article class="card product" id="vase" data-category="decor"><img src="vase.jpg" alt=""><div><h3>Ваза «Шалфей»</h3><p>2 390 ₽</p></div><button class="cta add" data-product="vase" aria-label="Добавить вазу Шалфей">Добавить</button></article>
+    </div>
+    <section class="section" aria-labelledby="cart">
+      <div class="section-title"><h2 id="cart">Корзина</h2><button class="pill" id="clear" hidden>Очистить</button></div>
+      <div class="card" aria-live="polite">
+        <p id="empty">В корзине пока пусто.</p>
+        <ul class="stack" id="order" hidden></ul>
+        <p id="total" hidden></p>
+      </div>
+    </section>
+  </main>
+  <nav aria-label="Разделы сайта">
+    <a href="index.html">Коллекция</a>
+    <a href="details.html" aria-current="page">Каталог</a>
+  </nav>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тёплая глина</string>
+    <color name="screen_background">#F3EFF8</color>
+    <color name="screen_text">#27213C</color>
+    <color name="brand_accent">#534077</color>
+    <bool name="light_system_bars">true</bool>
+</resources>

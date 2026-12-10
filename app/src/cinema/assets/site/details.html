@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Сеансы — После титров</title>
+  <link rel="stylesheet" href="../../../main/assets/site/theme.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="cinema">
+  <header>
+    <div class="head">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">▶</span>После титров</a>
+      <span class="demo">Демо</span>
+    </div>
+  </header>
+  <main>
+    <section class="intro"><p class="eyebrow">Камерный кинотеатр</p><h1>Сеансы</h1><p>Выберите день, чтобы посмотреть время показов.</p></section>
+    <div class="pills" role="group" aria-label="День сеанса">
+      <button class="pill" data-filter="fri" aria-pressed="true">Пятница</button>
+      <button class="pill" data-filter="sat" aria-pressed="false">Суббота</button>
+      <button class="pill" data-filter="sun" aria-pressed="false">Воскресенье</button>
+    </div>
+    <div class="stack">
+      <article class="card screening" data-category="fri"><time class="time" datetime="18:30">18:30</time><div class="film"><h3>Тихий берег</h3><p>Драма · 96 минут · 16+</p></div></article>
+      <article class="card screening" data-category="fri"><time class="time" datetime="20:40">20:40</time><div class="film"><h3>Ночная ветка</h3><p>Триллер · 105 минут · 16+</p></div></article>
+      <article class="card screening" data-category="sat" hidden><time class="time" datetime="15:20">15:20</time><div class="film"><h3>Письма из лета</h3><p>Мелодрама · 102 минуты · 12+</p></div></article>
+      <article class="card screening" data-category="sat" hidden><time class="time" datetime="18:10">18:10</time><div class="film"><h3>Пятый ряд</h3><p>Комедия · 90 минут · 12+</p></div></article>
+      <article class="card screening" data-category="sat" hidden><time class="time" datetime="20:30">20:30</time><div class="film"><h3>Ночная ветка</h3><p>Триллер · 105 минут · 16+</p></div></article>
+      <article class="card screening" data-category="sun" hidden><time class="time" datetime="14:00">14:00</time><div class="film"><h3>Фонари на набережной</h3><p>Анимация · 78 минут · 6+</p></div></article>
+      <article class="card screening" data-category="sun" hidden><time class="time" datetime="18:30">18:30</time><div class="film"><h3>Тихий берег</h3><p>Драма · 96 минут · 16+</p></div></article>
+    </div>
+  </main>
+  <nav aria-label="Разделы сайта">
+    <a href="index.html">Главная</a>
+    <a href="details.html" aria-current="page">Сеансы</a>
+  </nav>
+</body>
+</html>

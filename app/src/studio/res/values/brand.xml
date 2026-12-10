@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Линия</string>
+    <color name="screen_background">#171310</color>
+    <color name="screen_text">#FFF3E1</color>
+    <color name="brand_accent">#FFBA73</color>
+    <bool name="light_system_bars">false</bool>
+</resources>

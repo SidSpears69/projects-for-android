@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="site_url" translatable="false" />
+    <string name="load_error_title">Страница недоступна</string>
+    <string name="load_error_details">Проверьте подключение к интернету и попробуйте снова.</string>
+    <string name="retry">Повторить</string>
+</resources>

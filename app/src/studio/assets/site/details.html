@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Запись — Линия</title>
+  <link rel="stylesheet" href="../../../main/assets/site/theme.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="studio">
+  <header>
+    <div class="head">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">✂</span>Линия</a>
+      <span class="demo">Демо</span>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Суббота</p><h1>Запись на стрижку</h1>
+      <p>Выберите услугу и время. В демо запись подтверждается на экране.</p>
+    </section>
+    <form id="booking">
+      <fieldset>
+        <legend>Услуга</legend>
+        <div class="stack">
+          <label class="choice"><input type="radio" name="service" value="Мужская стрижка" checked> Мужская стрижка · 1 600 ₽</label>
+          <label class="choice"><input type="radio" name="service" value="Оформление бороды"> Оформление бороды · 1 000 ₽</label>
+          <label class="choice"><input type="radio" name="service" value="Стрижка и борода"> Стрижка и борода · 2 300 ₽</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Свободное время</legend>
+        <div class="pills">
+          <label class="choice"><input type="radio" name="slot" value="11:00" checked> 11:00</label>
+          <label class="choice"><input type="radio" name="slot" value="13:30"> 13:30</label>
+          <label class="choice"><input type="radio" name="slot" value="16:00"> 16:00</label>
+        </div>
+      </fieldset>
+      <button class="cta" type="submit">Подтвердить демозапись</button>
+      <p id="confirmation" class="output" role="status" hidden></p>
+    </form>
+  </main>
+  <nav aria-label="Разделы сайта">
+    <a href="index.html">Барбершоп</a>
+    <a href="details.html" aria-current="page">Запись</a>
+  </nav>
+</body>
+</html>
